@@ -1,7 +1,8 @@
 def menuHome():
-    stdin = input('''1)Go work
+    stdin = input('''1) Go work
 2) Go shop
 3) print stats
+q) quit
 
 choose something(123): ''')
 
