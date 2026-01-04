@@ -1,3 +1,5 @@
 from .menu import *
 from .printStats import printStats
-from .output import *
+from .output.output import output
+from .output.outputHome import outputHome
+from .output.outputWork import outputWork
