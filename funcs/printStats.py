@@ -1,11 +1,12 @@
 import json
 
-def printStats(localPos):
+def printStats(hunger, localPos):
     with open('./stats/money.json', 'r') as js:
         PlMoney = json.load(js)
-    
+
     print()
-    stats = {'Money': PlMoney["player"]}
+    stats = {'Money': PlMoney["player"],
+             'Hunger': hunger}
     for key in stats.keys():
         print(f"{key}: {stats[key]}")
     print(f"you are: {localPos}\n")

@@ -10,7 +10,6 @@ choose something(123): ''')
 
 def menuWork():
     stdin = input('''1) Work
-2) eat
 3) go home
 4) print stats\n
 choose something(1234): ''')
