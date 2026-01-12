@@ -10,6 +10,9 @@ while True:
 
     if localPos == 'q':
         break
+    
+    if hunger > 100:
+        hunger = 100
 
     if localPos == 'd':
         print("U DIED")

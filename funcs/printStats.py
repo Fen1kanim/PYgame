@@ -9,4 +9,4 @@ def printStats(hunger, localPos):
              'Hunger': hunger}
     for key in stats.keys():
         print(f"{key}: {stats[key]}")
-    print(f"you are: {localPos}\n")
+    print(f"you are at: {localPos}\n")

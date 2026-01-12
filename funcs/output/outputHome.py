@@ -6,7 +6,8 @@ def outputHome(hunger, localPos, stdin):
         hunger -= 5
         localPos = 'work'
     elif stdin == '2':
-        print("\nU went to the shop")
+        print("\nU went to the restorount")
+        localPos = 'rest'
     elif stdin == '3':
         printStats(hunger, localPos)
     elif stdin == 'q':
